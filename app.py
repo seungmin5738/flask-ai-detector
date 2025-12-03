@@ -15,7 +15,7 @@ if not os.path.exists(UPLOAD_FOLDER):
 app.config['UPLOAD_FOLDER'] = UPLOAD_FOLDER
 
 # 모델 로드 (전역 변수로 한 번만 로드)
-MODEL_PATH = 'model_final_v1_5.h5' # 파일 이름 확인하세요!
+MODEL_PATH = 'model.v1.h5' # 파일 이름 확인하세요!
 model = None
 
 def load_model():
@@ -105,4 +105,3 @@ if __name__ == '__main__':
     # Render에서는 포트가 환경변수로 제공됨
     port = int(os.environ.get('PORT', 5000))
     app.run(host='0.0.0.0', port=port)
-    
